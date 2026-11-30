@@ -122,7 +122,8 @@ It does not describe:
 - anything that depends on a deploy or on time ("messages sent before this deploy").
 
 Inline comments follow the same rule: they say what this piece does and **why**, never how
-another component behaves. If removing a comment costs the reader nothing, don't write it.
+another component behaves, not even by alluding to something done elsewhere in the code. If
+removing a comment costs the reader nothing, don't write it.
 
 ### Don't narrate the change
 
@@ -146,8 +147,8 @@ git diff --cached -U0 | grep -E '^\+\s*(/\*|\*|//|#|--|<!--|<%--)|\s(//|--)\s'
 ```
 
 Check that none describes a caller, another component, where data is stored or a deploy; none
-names another function as the origin of a value; none narrates the change; and no idea appears
-in more than one place.
+names another function as the origin of a value or alludes to something done elsewhere in the
+code; none narrates the change; and no idea appears in more than one place.
 
 ## Tests
 
