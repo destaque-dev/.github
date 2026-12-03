@@ -14,13 +14,13 @@ This repository is public: nothing internal goes in this file.
 
 ## Language
 
-The dividing line is durability.
+Write everything in **Portuguese**: code identifiers, comments and doc comments, `*.md`, commit
+messages, branch names, pull request **titles** and **descriptions**, review comments, and
+conversation with the developer.
 
-- **English**: everything that lands on disk or in git: code and identifiers, comments and doc
-  comments, `*.md`, commit messages, branch names, and pull request **titles** (the merge
-  commit carries the title into git).
-- **Portuguese**: what is read once and dies with the merge: pull request **descriptions**,
-  review comments, and conversation with the developer.
+- Fixed keywords stay as they are: the Conventional Commits type (`feat:`, `fix:`, ...) and the
+  branch prefix (`feat/`, `fix/`, `docs/`).
+- Files written for coding agents stay in **English**: `CLAUDE.md`, `AGENTS.md` and skills.
 - Don't translate existing content as a side task; only when you are already editing that file.
 
 ## Commits
@@ -62,7 +62,7 @@ Do **not** run `git commit` or `git push` unless the developer asks for that cas
 
 ### Message
 
-Conventional Commits, in English: `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`.
+Conventional Commits: `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`.
 History, deploy order and how other systems behave go in the commit message or the PR
 description — never in the code (see Documentation).
 
@@ -89,9 +89,9 @@ description — never in the code (see Documentation).
   to commit directly.
 - Open every PR as a **draft** (`gh pr create --draft`), for the developer to evaluate first.
 - The description follows the repository's `.github/pull_request_template.md`, or the
-  organization's (`pull_request_template.md` in this repository) when it has none, and is
-  written in Portuguese. Every task the reviewer must run — a queue, an IAM permission, a
-  setting, a script — goes under `## Dependências`, never in a section of its own.
+  organization's (`pull_request_template.md` in this repository) when it has none. Every task
+  the reviewer must run — a queue, an IAM permission, a setting, a script — goes under
+  `## Dependências`, never in a section of its own.
 
 ## Documentation and comments
 
