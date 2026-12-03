@@ -27,7 +27,9 @@ The dividing line is durability.
 
 ### The developer commits
 
-Do **not** run `git commit` or `git push` unless the developer asks for that case.
+Do **not** run `git commit` or `git push` unless the developer asks for that case. A request to
+open a pull request, or to finish a change, is not that ask: stage and suggest the message as
+below, and wait. The pull request comes after the developer commits.
 
 1. Stage **one commit at a time** (`git add <paths>` / `git update-index`). Never `git add -A`:
    the working tree often holds the developer's own unrelated changes.
